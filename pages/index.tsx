@@ -184,7 +184,7 @@ const baseCopy = {
     ],
     footer: "카자흐스탄 현지 법인 · 알마티",
     contact: "연락처",
-    address: "Nazarbayev Ave 65, 4층 401/5호, Almaty",
+    address: "Nazarbayev Ave 65, 4층 405/1호, Almaty",
     privacy:
       "입력 정보는 문의·예약 상담을 위해 담당자가 확인합니다. 접수만으로 예약이 확정되지는 않습니다.",
   },
@@ -363,7 +363,7 @@ const baseCopy = {
     ],
     footer: "Kazakhstan legal entity · Almaty",
     contact: "Contact",
-    address: "Nazarbayev Ave 65, 4F #401/5, Almaty",
+    address: "Nazarbayev Ave 65, 4F #405/1, Almaty",
     privacy:
       "Our coordinators use your details to handle your inquiry or booking request. Submission alone does not confirm a booking.",
   },
