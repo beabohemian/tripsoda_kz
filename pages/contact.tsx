@@ -144,7 +144,7 @@ export default function Contact() {
                                             <p className="text-xs text-gray-400 font-bold uppercase tracking-widest mb-1">Office Location</p>
                                             <p className="text-lg text-gray-700 font-medium leading-relaxed">
                                                 알마티 나자르바예프 대로 65,<br/>
-                                                비즈니스 센터 건물 4층 401/5호
+                                                비즈니스 센터 건물 4층 405/1호
                                             </p>
                                         </div>
                                     </div>
